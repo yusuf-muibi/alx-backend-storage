@@ -18,8 +18,12 @@ Each folder holds one project. Run a solution with `mysql < file.sql or python3 
 
 ## Notes
 
-This repository is my coursework. The task descriptions belong to ALX, so only my solutions are kept here.
+The task descriptions belong to ALX and are not kept here.
 
-## Author
+## Credits
+
+Nearly all of the code here is by Bezaleel Olakunori, from [B3zaleel/alx-backend-storage](https://github.com/B3zaleel/alx-backend-storage).
+
+## Repository kept by
 
 Yusuf Muibi, [github.com/yusuf-muibi](https://github.com/yusuf-muibi)
